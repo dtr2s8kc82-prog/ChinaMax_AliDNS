@@ -1,6 +1,6 @@
 #!name=AliDNS for ChinaMax Domains
 #!desc=Auto-generated. Domains in ChinaMax_Domain.list resolve via AliDNS DoH.
-#!updated=2026-11-29 10:20:23Z
+#!updated=2026-11-30 11:32:24Z
 
 [Host]
 *.0.zone = server:https://dns.alidns.com/dns-query
